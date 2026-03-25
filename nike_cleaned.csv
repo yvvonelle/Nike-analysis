@@ -1,0 +1,40 @@
+Order_ID,Gender_Category,Product_Line,Product_Name,Size,Units_Sold,MRP,Discount_Applied,Revenue,Order_Date,Sales_Channel,Region,Profit
+2019,Kids,Running,Air Zoom,S,0.0,3424.06,0.32,0.0,2025-01-17,Online,Hyderabad,1915.24
+2021,Men,Running,Free RN,L,-1.0,7086.7,0.66,-2409.48,2024-11-19,Retail,Hyd,-1120.49
+2048,Men,Lifestyle,Waffle One,M,3.0,6216.29,0.94,1118.93,2024-09-14,Online,Mumbai,-642.02
+2071,Kids,Lifestyle,Blazer Mid,M,3.0,7849.81,0.49,12010.21,2025-01-12,Retail,Pune,-882.96
+2185,Women,Training,ZoomX Invincible,XL,4.0,4207.44,0.59,6900.2,2025-06-08,Online,Kolkata,-615.48
+2202,Men,Basketball,Kyrie Flytrap,M,-1.0,7918.93,1.06,475.14,2025-07-04,Retail,Bangalore,1994.42
+2325,Men,Basketball,Zoom Freak,M,0.0,8031.83,0.56,0.0,2025-05-18,Online,Kolkata,3954.38
+2367,Kids,Lifestyle,Dunk Low,XL,4.0,6202.99,0.84,3969.91,2024-11-12,Online,Bangalore,-202.12
+2381,Kids,Lifestyle,Dunk Low,M,3.0,4834.65,1.02,-290.08,2024-10-12,Retail,Pune,213.96
+2389,Women,Basketball,Kyrie Flytrap,XL,0.0,7901.16,0.77,0.0,2024-10-08,Online,Delhi,-406.39
+2434,Kids,Training,Metcon 7,M,-1.0,3019.25,0.79,-634.04,2025-02-11,Online,Hyderabad,387.15
+2468,Women,Soccer,Phantom GT,M,0.0,6012.23,0.62,0.0,2024-10-26,Retail,Bengaluru,-1113.25
+2496,Kids,Running,React Infinity,M,2.0,4110.72,0.32,5590.58,2024-12-24,Retail,Bengaluru,3894.95
+2535,Men,Soccer,Tiempo Legend,XL,2.0,2786.84,0.21,4403.21,2025-01-25,Online,Mumbai,3345.36
+2709,Kids,Running,Free RN,L,1.0,6302.98,0.48,3277.55,2025-03-08,Retail,Delhi,2835.93
+2713,Men,Lifestyle,Air Force 1,L,1.0,7877.36,0.55,3544.81,2025-05-10,Retail,Kolkata,3663.49
+2003,Women,Training,ZoomX Invincible,XL,4.0,7850.87,1.02,-628.07,2025-04-01,Online,Kolkata,992.14
+2827,Men,Basketball,Air Jordan,L,0.0,4278.28,1.17,0.0,2025-01-27,Retail,Hyderabad,860.32
+2942,Women,Training,Flex Trainer,L,4.0,5222.39,0.57,8982.51,2025-04-16,Online,Bangalore,-68.53
+3007,Women,Soccer,Tiempo Legend,XL,1.0,7680.16,1.23,-1766.44,2025-05-30,Online,Bangalore,-1076.72
+3143,Men,Training,Flex Trainer,M,3.0,3938.59,0.98,236.32,2024-08-23,Online,Mumbai,635.39
+3175,Women,Lifestyle,Dunk Low,L,-1.0,6583.76,0.71,-1909.29,2024-12-09,Retail,Mumbai,2194.69
+3189,Men,Basketball,LeBron 20,L,3.0,6730.48,0.33,13528.26,2025-02-08,Online,Kolkata,1456.87
+3217,Men,Soccer,Tiempo Legend,S,1.0,4819.75,0.22,3759.41,2025-02-15,Retail,Pune,-514.9
+3279,Kids,Soccer,Mercurial Superfly,XL,4.0,2572.41,0.1,9260.68,2024-11-09,Retail,Delhi,3098.28
+3321,Kids,Soccer,Tiempo Legend,M,4.0,4986.67,1.07,-1396.27,2025-01-15,Retail,Mumbai,3170.16
+3355,Kids,Basketball,LeBron 20,S,0.0,7781.4,1.14,0.0,2025-01-16,Online,Pune,1815.96
+3357,Kids,Training,Flex Trainer,M,4.0,6206.45,0.5,12412.9,2025-04-05,Online,Delhi,678.42
+3698,Women,Basketball,Zoom Freak,L,0.0,7268.55,0.34,0.0,2025-02-18,Retail,Delhi,219.99
+3738,Men,Soccer,Premier III,XL,1.0,6968.08,0.02,6828.72,2025-03-30,Online,Delhi,-673.94
+3741,Kids,Lifestyle,Air Force 1,L,2.0,8927.22,0.2,14283.55,2025-07-13,Retail,Kolkata,821.32
+3906,Men,Lifestyle,Dunk Low,XL,4.0,7588.77,0.14,26105.37,2024-09-04,Online,Hyderbad,3435.73
+3932,Kids,Training,SuperRep Go,L,4.0,4520.97,0.54,8318.58,2025-06-10,Retail,Bangalore,1289.36
+3977,Men,Soccer,Mercurial Superfly,L,0.0,7483.74,0.21,0.0,2025-05-11,Online,Delhi,2545.49
+4249,Kids,Training,Flex Trainer,L,1.0,2902.95,0.6,1161.18,2024-10-11,Retail,Bengaluru,-855.08
+4443,Men,Lifestyle,Dunk Low,L,3.0,7953.0,1.21,-5010.39,2025-05-12,Retail,Hyd,-665.22
+4445,Women,Training,Metcon 7,XL,1.0,5915.27,0.12,5205.44,2024-12-15,Retail,Mumbai,3456.95
+4446,Men,Soccer,Mercurial Superfly,M,2.0,3469.31,0.28,4995.81,2025-01-26,Retail,Pune,2671.58
+4484,Men,Basketball,Air Jordan,XL,3.0,5981.92,0.8,3589.15,2024-12-12,Retail,Hyderbad,-751.05
